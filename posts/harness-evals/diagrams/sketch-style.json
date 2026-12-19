@@ -1,0 +1,39 @@
+{
+  "preset": "sketch",
+  "source": "blog's recent in-post look posts/LocalLLM/banner.png (graphite pencil on dotted paper, handwriting) + neon accent #D7F23C from posts/invest1200dollar/banner.png and this post's banner, used as highlighter fill",
+  "background": "#F7F6F1",
+  "colors": {
+    "ink": "#2B2B28",
+    "muted": "#66665F",
+    "line": "#4A4A45",
+    "surface": "#FFFFFF",
+    "surface2": "#EFEEE7",
+    "accent": "#C6E02E",
+    "accent2": "#B3362C",
+    "accent3": "#3E7CB1",
+    "good": "#5E8C1F",
+    "warn": "#C98A10",
+    "bad": "#B3362C"
+  },
+  "font": {
+    "family": "Chalkboard SE, Noteworthy, Bradley Hand, sans-serif",
+    "heading": "Marker Felt, Chalkboard SE, sans-serif",
+    "mono": "Menlo, monospace",
+    "size": 15
+  },
+  "shape": {
+    "radius": 10,
+    "stroke": 1.6,
+    "shadow": "none",
+    "fill": "outline"
+  },
+  "lines": {
+    "width": 1.8,
+    "route": "orthogonal",
+    "arrow": "open"
+  },
+  "sketch": 1,
+  "grid": 0,
+  "minFontPx": 12,
+  "margin": 0.06
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "round": 1,
+    "at": "2026-12-17T19:04:52.376Z",
+    "error": 0,
+    "warn": 2,
+    "note": 1,
+    "stats": {
+      "texts": 12,
+      "words": 36,
+      "boxes": 0,
+      "links": 0,
+      "crossings": 0,
+      "minPx": 13,
+      "minContrast": 6.34,
+      "fonts": {
+        "\"Avenir Next Condensed\", \"Helvetica Neue\", sans-serif": "Avenir Next Condensed",
+        "Impact, \"DIN Condensed\", sans-serif": "Impact",
+        "\"Marker Felt\", Noteworthy, \"Chalkboard SE\", sans-serif": "Marker Felt"
+      },
+      "colours": 9,
+      "content": {
+        "x": 81,
+        "y": 0,
+        "w": 1519,
+        "h": 840
+      }
+    }
+  },
+  {
+    "round": 2,
+    "at": "2026-12-17T19:05:04.467Z",
+    "error": 0,
+    "warn": 1,
+    "note": 2,
+    "stats": {
+      "texts": 12,
+      "words": 36,
+      "boxes": 0,
+      "links": 0,
+      "crossings": 0,
+      "minPx": 13,
+      "minContrast": 6.34,
+      "fonts": {
+        "\"Avenir Next Condensed\", \"Helvetica Neue\", sans-serif": "Avenir Next Condensed",
+        "Impact, \"DIN Condensed\", sans-serif": "Impact",
+        "\"Marker Felt\", Noteworthy, \"Chalkboard SE\", sans-serif": "Marker Felt"
+      },
+      "colours": 9,
+      "content": {
+        "x": 81,
+        "y": 0,
+        "w": 1519,
+        "h": 820
+      }
+    }
+  },
+  {
+    "round": 3,
+    "at": "2026-12-17T19:05:12.951Z",
+    "error": 0,
+    "warn": 1,
+    "note": 2,
+    "stats": {
+      "texts": 12,
+      "words": 36,
+      "boxes": 0,
+      "links": 0,
+      "crossings": 0,
+      "minPx": 13,
+      "minContrast": 6.34,
+      "fonts": {
+        "\"Avenir Next Condensed\", \"Helvetica Neue\", sans-serif": "Avenir Next Condensed",
+        "Impact, \"DIN Condensed\", sans-serif": "Impact",
+        "\"Marker Felt\", Noteworthy, \"Chalkboard SE\", sans-serif": "Marker Felt"
+      },
+      "colours": 9,
+      "content": {
+        "x": 81,
+        "y": 0,
+        "w": 1519,
+        "h": 820
+      }
+    }
+  },
+  {
+    "round": 4,
+    "at": "2026-12-17T19:05:18.970Z",
+    "error": 0,
+    "warn": 1,
+    "note": 2,
+    "stats": {
+      "texts": 12,
+      "words": 36,
+      "boxes": 0,
+      "links": 0,
+      "crossings": 0,
+      "minPx": 13,
+      "minContrast": 6.34,
+      "fonts": {
+        "\"Avenir Next Condensed\", \"Helvetica Neue\", sans-serif": "Avenir Next Condensed",
+        "Impact, \"DIN Condensed\", sans-serif": "Impact",
+        "\"Marker Felt\", Noteworthy, \"Chalkboard SE\", sans-serif": "Marker Felt"
+      },
+      "colours": 9,
+      "content": {
+        "x": 81,
+        "y": 0,
+        "w": 1519,
+        "h": 820
+      }
+    }
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "round": 1,
+    "at": "2026-12-17T19:07:07.190Z",
+    "error": 0,
+    "warn": 0,
+    "note": 1,
+    "stats": {
+      "texts": 14,
+      "words": 52,
+      "boxes": 3,
+      "links": 2,
+      "crossings": 1,
+      "minPx": 12,
+      "minContrast": 4.51,
+      "fonts": {
+        "\"Marker Felt\", \"Chalkboard SE\", sans-serif": "Marker Felt",
+        "\"Chalkboard SE\", Noteworthy, \"Bradley Hand\", sans-serif": "Chalkboard SE"
+      },
+      "colours": 10,
+      "content": {
+        "x": 54,
+        "y": 58,
+        "w": 1414,
+        "h": 776
+      }
+    }
+  },
+  {
+    "round": 2,
+    "at": "2026-12-17T19:07:52.695Z",
+    "error": 0,
+    "warn": 0,
+    "note": 1,
+    "stats": {
+      "texts": 14,
+      "words": 52,
+      "boxes": 3,
+      "links": 2,
+      "crossings": 1,
+      "minPx": 12,
+      "minContrast": 5.35,
+      "fonts": {
+        "\"Marker Felt\", \"Chalkboard SE\", sans-serif": "Marker Felt",
+        "\"Chalkboard SE\", Noteworthy, \"Bradley Hand\", sans-serif": "Chalkboard SE"
+      },
+      "colours": 9,
+      "content": {
+        "x": 54,
+        "y": 58,
+        "w": 1414,
+        "h": 776
+      }
+    }
+  }
+]

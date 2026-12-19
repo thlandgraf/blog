@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="ik-title ik-desc" font-family="Chalkboard SE, Noteworthy, Bradley Hand, sans-serif">
+  <title id="ik-title">Focused tests during the run, full suite after</title>
+  <desc id="ik-desc">A six-hour timeline: many small focused test subsets run throughout the agent run, selected by tags, per-suite AGENTS.md and nx affected; the full suite runs once at the end.</desc>
+  <rect data-ik-bg="1" x="0" y="0" width="1600" height="900" fill="#F7F6F1"/>
+  <path d="M136 514.82 h28 v40.8 h-28 Z" fill="#EFEEE7" stroke="#4A4A45" stroke-width="2"/>
+  <path d="M196.09411764705882 493.22 h28 v62.4 h-28 Z" fill="#EFEEE7" stroke="#4A4A45" stroke-width="2"/>
+  <path d="M256.18823529411765 522.02 h28 v33.6 h-28 Z" fill="#EFEEE7" stroke="#4A4A45" stroke-width="2"/>
+  <path d="M316.28235294117644 502.82 h28 v52.8 h-28 Z" fill="#EFEEE7" stroke="#4A4A45" stroke-width="2"/>
+  <path d="M376.3764705882353 483.62 h28 v72 h-28 Z" fill="#EFEEE7" stroke="#4A4A45" stroke-width="2"/>
+  <path d="M436.47058823529414 519.62 h28 v36 h-28 Z" fill="#EFEEE7" stroke="#4A4A45" stroke-width="2"/>
+  <path d="M496.56470588235294 498.02 h28 v57.6 h-28 Z" fill="#EFEEE7" stroke="#4A4A45" stroke-width="2"/>
+  <path d="M556.6588235294118 510.02 h28 v45.6 h-28 Z" fill="#EFEEE7" stroke="#4A4A45" stroke-width="2"/>
+  <path d="M616.7529411764706 488.42 h28 v67.2 h-28 Z" fill="#EFEEE7" stroke="#4A4A45" stroke-width="2"/>
+  <path d="M676.8470588235296 524.42 h28 v31.2 h-28 Z" fill="#EFEEE7" stroke="#4A4A45" stroke-width="2"/>
+  <path d="M736.9411764705883 505.22 h28 v50.4 h-28 Z" fill="#EFEEE7" stroke="#4A4A45" stroke-width="2"/>
+  <path d="M797.0352941176471 495.62 h28 v60 h-28 Z" fill="#EFEEE7" stroke="#4A4A45" stroke-width="2"/>
+  <path d="M857.1294117647059 517.22 h28 v38.4 h-28 Z" fill="#EFEEE7" stroke="#4A4A45" stroke-width="2"/>
+  <path d="M917.2235294117647 500.42 h28 v55.2 h-28 Z" fill="#EFEEE7" stroke="#4A4A45" stroke-width="2"/>
+  <path d="M977.3176470588236 512.42 h28 v43.2 h-28 Z" fill="#EFEEE7" stroke="#4A4A45" stroke-width="2"/>
+  <path d="M1037.4117647058824 490.82 h28 v64.8 h-28 Z" fill="#EFEEE7" stroke="#4A4A45" stroke-width="2"/>
+  <path d="M1097.5058823529412 519.62 h28 v36 h-28 Z" fill="#EFEEE7" stroke="#4A4A45" stroke-width="2"/>
+  <path d="M1157.6 502.82 h28 v52.8 h-28 Z" fill="#EFEEE7" stroke="#4A4A45" stroke-width="2"/>
+  <path d="M1207.6000000000001 345.62 h56 v210 h-56 Z" fill="#C6E02E" stroke="#2B2B28" stroke-width="1.8"/>
+  <path d="M155.81 677.71 Q336.41 671.12 517.1 674.85 Q515.77 717.24 516.63 759.65 Q337.54 760.77 158.47 758.04 Q156.28 717.74 154.96 677.39" fill="#F7F6F1"/><rect x="154" y="671.62" width="364" height="88" fill="none" stroke="none" data-ik-box="tags"/><path d="M152.19 670.82 Q335.24 676.48 518.32 672.11 Q520.09 717.23 520.15 762.39 Q338.15 766.02 156.21 760.12 Q153.84 714.83 150.93 669.57" fill="none" stroke="#4A4A45" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M155.06 672.47 Q336.85 672.74 518.63 670.78 Q517.39 715.49 518.31 760.21 Q335.59 758.19 152.88 760.79 Q153.82 717.2 153.74 673.59" fill="none" stroke="#4A4A45" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.55"/>
+  <path d="M619.76 676.29 Q799.21 677.05 978.66 676.67 Q978.81 716.69 980.64 756.67 Q802.6 761.66 624.52 758.43 Q622.57 717.03 618.45 675.8" fill="#F7F6F1"/><rect x="618" y="671.62" width="364" height="88" fill="none" stroke="none" data-ik-box="agents-md"/><path d="M620.06 669.25 Q800.64 670.53 981.18 674.39 Q981.6 716.69 979.57 758.95 Q799.01 758.26 618.47 760.51 Q620.16 715.45 620.82 670.38" fill="none" stroke="#4A4A45" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M618.24 674.15 Q799.46 676.47 980.56 669.58 Q980.66 715.89 983.16 762.13 Q799.71 764.39 616.28 760.6 Q618.39 718.17 618.77 675.7" fill="none" stroke="#4A4A45" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.55"/>
+  <path d="M1085.62 673.63 Q1265.14 678.37 1444.73 677.3 Q1444.61 717.03 1446.58 756.72 Q1265.33 759.82 1084.12 755.28 Q1085.84 714.42 1085.34 673.52" fill="#F7F6F1"/><rect x="1082" y="671.62" width="364" height="88" fill="none" stroke="none" data-ik-box="nx-affected"/><path d="M1080.81 673.07 Q1264.73 673.98 1448.66 672.95 Q1449.51 715.19 1448.16 757.43 Q1264.04 760.68 1079.9 761.13 Q1080.87 716.79 1079.58 672.45" fill="none" stroke="#4A4A45" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M1081.51 669.28 Q1262.75 674.95 1444.03 670.19 Q1444.41 713.74 1446.23 757.27 Q1264.96 757.86 1083.69 757.55 Q1083.31 714.17 1083.19 670.79" fill="none" stroke="#4A4A45" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.55"/>
+  <path d="M111.86 557.09 Q809.71 552.63 1507.57 553.7" fill="none" stroke="#2B2B28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-ik-link="link-1"/><path d="M1488 564.98 L1506 555.62 L1488 546.26" fill="none" stroke="#2B2B28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M114 539.62 V571.62" fill="none" stroke="#4A4A45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M300.9333333333334 539.62 V571.62" fill="none" stroke="#4A4A45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M487.86666666666673 539.62 V571.62" fill="none" stroke="#4A4A45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M674.8000000000001 539.62 V571.62" fill="none" stroke="#4A4A45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M861.7333333333335 539.62 V571.62" fill="none" stroke="#4A4A45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1048.666666666667 539.62 V571.62" fill="none" stroke="#4A4A45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1235.6000000000001 539.62 V571.62" fill="none" stroke="#4A4A45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="54" y="91.6" font-size="47" font-family="Marker Felt, Chalkboard SE, sans-serif" font-weight="700" fill="#2B2B28">Focused tests during the run, full suite after</text>
+  <text x="54" y="141.5" font-size="30" fill="#66665F">many small test subsets while the agent works, everything once at the end</text>
+  <text x="114" y="635.62" font-size="25.5" text-anchor="middle" fill="#66665F">0h</text>
+  <text x="300.93" y="635.62" font-size="25.5" text-anchor="middle" fill="#66665F">1h</text>
+  <text x="487.87" y="635.62" font-size="25.5" text-anchor="middle" fill="#66665F">2h</text>
+  <text x="674.8" y="635.62" font-size="25.5" text-anchor="middle" fill="#66665F">3h</text>
+  <text x="861.73" y="635.62" font-size="25.5" text-anchor="middle" fill="#66665F">4h</text>
+  <text x="1048.67" y="635.62" font-size="25.5" text-anchor="middle" fill="#66665F">5h</text>
+  <text x="1235.6" y="635.62" font-size="25.5" text-anchor="middle" fill="#66665F">6h</text>
+  <text x="674.8" y="443.62" font-size="30" text-anchor="middle" fill="#2B2B28">focused subsets, after every step</text>
+  <rect x="1269.77" y="343.37" width="171.66" height="52.5" rx="26.25" fill="#C6E02E" data-ik-box="pill-full-suite"/>
+  <text x="1355.6" y="380.42" font-size="30" font-weight="700" text-anchor="middle" fill="#111111" data-ik-in="pill-full-suite">full suite</text>
+  <text x="154" y="655.62" font-size="25.5" font-style="italic" fill="#66665F">selected by</text>
+  <g data-ik-icon="tag" transform="translate(171.6,693.62) scale(1.8333)"><path d="M6.5 7.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0 M3 6v5.172a2 2 0 0 0 .586 1.414l7.71 7.71a2.41 2.41 0 0 0 3.408 0l5.592 -5.592a2.41 2.41 0 0 0 0 -3.408l-7.71 -7.71a2 2 0 0 0 -1.414 -.586h-5.172a3 3 0 0 0 -3 3" fill="none" stroke="#2B2B28" stroke-width="2.09" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="231.44" y="724.62" font-size="30" font-weight="700" fill="#2B2B28" data-ik-in="tags">tags</text>
+  <g data-ik-icon="file-text" transform="translate(635.6,693.62) scale(1.8333)"><path d="M14 3v4a1 1 0 0 0 1 1h4 M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2 M9 9l1 0 M9 13l6 0 M9 17l6 0" fill="none" stroke="#2B2B28" stroke-width="2.09" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="695.44" y="724.62" font-size="30" font-weight="700" fill="#2B2B28" data-ik-in="agents-md">AGENTS.md</text>
+  <g data-ik-icon="git-branch" transform="translate(1099.6,693.62) scale(1.8333)"><path d="M5 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0 M5 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0 M15 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0 M7 8l0 8 M9 18h6a2 2 0 0 0 2 -2v-5 M14 14l3 -3l3 3" fill="none" stroke="#2B2B28" stroke-width="2.09" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="1159.44" y="724.62" font-size="30" font-weight="700" fill="#2B2B28" data-ik-in="nx-affected">nx affected</text>
+</svg>

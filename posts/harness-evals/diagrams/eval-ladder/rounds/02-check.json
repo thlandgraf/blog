@@ -1,0 +1,23 @@
+{
+  "findings": [],
+  "stats": {
+    "texts": 16,
+    "words": 51,
+    "boxes": 3,
+    "links": 3,
+    "crossings": 0,
+    "minPx": 12.8,
+    "minContrast": 5.35,
+    "fonts": {
+      "\"Marker Felt\", \"Chalkboard SE\", sans-serif": "Marker Felt",
+      "\"Chalkboard SE\", Noteworthy, \"Bradley Hand\", sans-serif": "Chalkboard SE"
+    },
+    "colours": 7,
+    "content": {
+      "x": 45,
+      "y": 58,
+      "w": 1501,
+      "h": 734
+    }
+  }
+}

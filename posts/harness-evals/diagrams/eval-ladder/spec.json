@@ -1,0 +1,66 @@
+{
+  "name": "eval-ladder",
+  "title": "\"Done\" is a ladder of evals",
+  "description": "A three-step staircase: scripted evals (tests green, latency) at the bottom, AI judges against acceptance criteria in the middle, and the browser walk against a UX manifesto at the top; cost and judgment rise with each rung.",
+  "goals": [
+    "\"Done\" is not one check but three rungs, from scripted to judgment-based",
+    "Rung 1 Scripted evals: tests green, response times",
+    "Rung 2 AI judge: acceptance criteria, specification",
+    "Rung 3 Browser walk: UX manifesto (focal point)",
+    "An axis shows cost and judgment rising"
+  ],
+  "avoid": [
+    "invented statistics",
+    "brand logos"
+  ],
+  "canvas": {
+    "width": 1600,
+    "height": 900,
+    "exact": true
+  },
+  "display": 800,
+  "formats": [
+    "jpg"
+  ],
+  "out": "/Users/tl/hack/Landisoft/blog/posts/harness-evals/eval-ladder.jpg",
+  "maxRounds": 4,
+  "style": {
+    "preset": "sketch",
+    "source": "--style diagrams/sketch-style.json",
+    "background": "#F7F6F1",
+    "colors": {
+      "ink": "#2B2B28",
+      "muted": "#66665F",
+      "line": "#4A4A45",
+      "surface": "#FFFFFF",
+      "surface2": "#EFEEE7",
+      "accent": "#C6E02E",
+      "accent2": "#B3362C",
+      "accent3": "#3E7CB1",
+      "good": "#5E8C1F",
+      "warn": "#C98A10",
+      "bad": "#B3362C"
+    },
+    "font": {
+      "family": "Chalkboard SE, Noteworthy, Bradley Hand, sans-serif",
+      "heading": "Marker Felt, Chalkboard SE, sans-serif",
+      "mono": "Menlo, monospace",
+      "size": 15
+    },
+    "shape": {
+      "radius": 10,
+      "stroke": 1.6,
+      "shadow": "none",
+      "fill": "outline"
+    },
+    "lines": {
+      "width": 1.8,
+      "route": "orthogonal",
+      "arrow": "open"
+    },
+    "sketch": 1,
+    "grid": 0,
+    "minFontPx": 12,
+    "margin": 0.06
+  }
+}

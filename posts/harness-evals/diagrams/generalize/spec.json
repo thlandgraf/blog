@@ -1,0 +1,65 @@
+{
+  "name": "generalize",
+  "title": "Generalize the fix, do not memorize the finding",
+  "description": "A pentest finding can be pasted into the security agent, which then only fixes that one hole and misses the same class elsewhere next project; or it can be generalized into a class of checks, which carries over to the next project.",
+  "goals": [
+    "Generalizing a failure into a class beats pasting the specific failure",
+    "Start: pentest finding",
+    "Path A paste the finding: fixes one hole, next project fails (bad)",
+    "Path B generalize into a class: checks every case, next project passes (focal point)"
+  ],
+  "avoid": [
+    "invented statistics",
+    "brand logos"
+  ],
+  "canvas": {
+    "width": 1600,
+    "height": 900,
+    "exact": true
+  },
+  "display": 800,
+  "formats": [
+    "jpg"
+  ],
+  "out": "/Users/tl/hack/Landisoft/blog/posts/harness-evals/generalize.jpg",
+  "maxRounds": 4,
+  "style": {
+    "preset": "sketch",
+    "source": "--style diagrams/sketch-style.json",
+    "background": "#F7F6F1",
+    "colors": {
+      "ink": "#2B2B28",
+      "muted": "#66665F",
+      "line": "#4A4A45",
+      "surface": "#FFFFFF",
+      "surface2": "#EFEEE7",
+      "accent": "#C6E02E",
+      "accent2": "#B3362C",
+      "accent3": "#3E7CB1",
+      "good": "#5E8C1F",
+      "warn": "#C98A10",
+      "bad": "#B3362C"
+    },
+    "font": {
+      "family": "Chalkboard SE, Noteworthy, Bradley Hand, sans-serif",
+      "heading": "Marker Felt, Chalkboard SE, sans-serif",
+      "mono": "Menlo, monospace",
+      "size": 15
+    },
+    "shape": {
+      "radius": 10,
+      "stroke": 1.6,
+      "shadow": "none",
+      "fill": "outline"
+    },
+    "lines": {
+      "width": 1.8,
+      "route": "orthogonal",
+      "arrow": "open"
+    },
+    "sketch": 1,
+    "grid": 0,
+    "minFontPx": 12,
+    "margin": 0.06
+  }
+}

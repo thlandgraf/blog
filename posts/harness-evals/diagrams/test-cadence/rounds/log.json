@@ -1,0 +1,110 @@
+[
+  {
+    "round": 1,
+    "at": "2026-12-17T19:07:35.335Z",
+    "error": 0,
+    "warn": 1,
+    "note": 0,
+    "stats": {
+      "texts": 15,
+      "words": 41,
+      "boxes": 3,
+      "links": 1,
+      "crossings": 0,
+      "minPx": 12.8,
+      "minContrast": 5.35,
+      "fonts": {
+        "\"Marker Felt\", \"Chalkboard SE\", sans-serif": "Marker Felt",
+        "\"Chalkboard SE\", Noteworthy, \"Bradley Hand\", sans-serif": "Chalkboard SE"
+      },
+      "colours": 7,
+      "content": {
+        "x": 54,
+        "y": 58,
+        "w": 1467,
+        "h": 842
+      }
+    }
+  },
+  {
+    "round": 2,
+    "at": "2026-12-17T19:08:16.993Z",
+    "error": 0,
+    "warn": 1,
+    "note": 0,
+    "stats": {
+      "texts": 15,
+      "words": 41,
+      "boxes": 3,
+      "links": 1,
+      "crossings": 0,
+      "minPx": 12.8,
+      "minContrast": 5.35,
+      "fonts": {
+        "\"Marker Felt\", \"Chalkboard SE\", sans-serif": "Marker Felt",
+        "\"Chalkboard SE\", Noteworthy, \"Bradley Hand\", sans-serif": "Chalkboard SE"
+      },
+      "colours": 7,
+      "content": {
+        "x": 54,
+        "y": 58,
+        "w": 1454,
+        "h": 706
+      }
+    }
+  },
+  {
+    "round": 3,
+    "at": "2026-12-17T19:08:25.379Z",
+    "error": 0,
+    "warn": 0,
+    "note": 0,
+    "stats": {
+      "texts": 15,
+      "words": 41,
+      "boxes": 3,
+      "links": 1,
+      "crossings": 0,
+      "minPx": 12.8,
+      "minContrast": 5.35,
+      "fonts": {
+        "\"Marker Felt\", \"Chalkboard SE\", sans-serif": "Marker Felt",
+        "\"Chalkboard SE\", Noteworthy, \"Bradley Hand\", sans-serif": "Chalkboard SE"
+      },
+      "colours": 7,
+      "content": {
+        "x": 54,
+        "y": 58,
+        "w": 1454,
+        "h": 706
+      }
+    }
+  },
+  {
+    "round": 4,
+    "at": "2026-12-17T19:08:35.024Z",
+    "error": 0,
+    "warn": 0,
+    "note": 0,
+    "stats": {
+      "texts": 15,
+      "words": 41,
+      "boxes": 3,
+      "links": 1,
+      "crossings": 0,
+      "minPx": 12.8,
+      "minContrast": 5.35,
+      "fonts": {
+        "\"Marker Felt\", \"Chalkboard SE\", sans-serif": "Marker Felt",
+        "\"Chalkboard SE\", Noteworthy, \"Bradley Hand\", sans-serif": "Chalkboard SE"
+      },
+      "colours": 7,
+      "content": {
+        "x": 54,
+        "y": 58,
+        "w": 1452,
+        "h": 778
+      }
+    }
+  }
+]

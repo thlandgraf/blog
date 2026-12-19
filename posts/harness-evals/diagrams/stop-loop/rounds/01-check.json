@@ -1,0 +1,46 @@
+{
+  "findings": [
+    {
+      "level": "error",
+      "code": "overlap",
+      "msg": "text \"Improved?\" overlaps \"Measure\"",
+      "at": {
+        "x": 183,
+        "y": 705,
+        "w": 165,
+        "h": 29
+      }
+    },
+    {
+      "level": "warn",
+      "code": "contrast",
+      "msg": "text \"beware technology overkill\" has a contrast of 4.2:1 on #F7F6F1 - needs 4.5:1 at this size",
+      "at": {
+        "x": 1185,
+        "y": 790,
+        "w": 312,
+        "h": 36
+      }
+    }
+  ],
+  "stats": {
+    "texts": 14,
+    "words": 48,
+    "boxes": 5,
+    "links": 5,
+    "crossings": 0,
+    "minPx": 12,
+    "minContrast": 4.17,
+    "fonts": {
+      "\"Marker Felt\", \"Chalkboard SE\", sans-serif": "Marker Felt",
+      "\"Chalkboard SE\", Noteworthy, \"Bradley Hand\", sans-serif": "Chalkboard SE"
+    },
+    "colours": 10,
+    "content": {
+      "x": 26,
+      "y": 58,
+      "w": 1522,
+      "h": 804
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "level": "warn",
+      "code": "thin",
+      "msg": "18 lines are thinner than 0.8 px at the display size and will look faint or vanish",
+      "at": {
+        "x": 136,
+        "y": 515,
+        "w": 28,
+        "h": 41
+      }
+    }
+  ],
+  "stats": {
+    "texts": 15,
+    "words": 41,
+    "boxes": 3,
+    "links": 1,
+    "crossings": 0,
+    "minPx": 12.8,
+    "minContrast": 5.35,
+    "fonts": {
+      "\"Marker Felt\", \"Chalkboard SE\", sans-serif": "Marker Felt",
+      "\"Chalkboard SE\", Noteworthy, \"Bradley Hand\", sans-serif": "Chalkboard SE"
+    },
+    "colours": 7,
+    "content": {
+      "x": 54,
+      "y": 58,
+      "w": 1454,
+      "h": 706
+    }
+  }
+}

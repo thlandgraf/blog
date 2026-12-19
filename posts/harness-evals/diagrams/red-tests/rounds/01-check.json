@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "level": "note",
+      "code": "crossing",
+      "msg": "the connector from \"Red test\" to \"Test wrong?\" crosses the connector from \"Red test\" to \"Regression\" - reorder the boxes or route around to avoid it",
+      "at": {
+        "x": 789,
+        "y": 379,
+        "w": 24,
+        "h": 24
+      }
+    }
+  ],
+  "stats": {
+    "texts": 14,
+    "words": 52,
+    "boxes": 3,
+    "links": 2,
+    "crossings": 1,
+    "minPx": 12,
+    "minContrast": 4.51,
+    "fonts": {
+      "\"Marker Felt\", \"Chalkboard SE\", sans-serif": "Marker Felt",
+      "\"Chalkboard SE\", Noteworthy, \"Bradley Hand\", sans-serif": "Chalkboard SE"
+    },
+    "colours": 10,
+    "content": {
+      "x": 54,
+      "y": 58,
+      "w": 1414,
+      "h": 776
+    }
+  }
+}

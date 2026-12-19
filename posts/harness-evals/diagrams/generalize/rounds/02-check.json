@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "level": "note",
+      "code": "crossing",
+      "msg": "the connector from \"Pentest finding\" to \"Paste the finding\" crosses the connector from \"Pentest finding\" to \"Generalize into a class\" - reorder the boxes or route around to avoid it",
+      "at": {
+        "x": 454,
+        "y": 506,
+        "w": 24,
+        "h": 24
+      }
+    }
+  ],
+  "stats": {
+    "texts": 17,
+    "words": 59,
+    "boxes": 5,
+    "links": 4,
+    "crossings": 1,
+    "minPx": 12,
+    "minContrast": 4.61,
+    "fonts": {
+      "\"Marker Felt\", \"Chalkboard SE\", sans-serif": "Marker Felt",
+      "\"Chalkboard SE\", Noteworthy, \"Bradley Hand\", sans-serif": "Chalkboard SE"
+    },
+    "colours": 11,
+    "content": {
+      "x": 54,
+      "y": 58,
+      "w": 1495,
+      "h": 764
+    }
+  }
+}

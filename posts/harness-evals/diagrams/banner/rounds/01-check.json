@@ -1,0 +1,53 @@
+{
+  "findings": [
+    {
+      "level": "warn",
+      "code": "through",
+      "msg": "a line runs through the text \"UNSUPERVISED\"",
+      "at": {
+        "x": 96,
+        "y": 286,
+        "w": 945,
+        "h": 193
+      }
+    },
+    {
+      "level": "warn",
+      "code": "thin",
+      "msg": "59 lines are thinner than 0.8 px at the display size and will look faint or vanish",
+      "at": {
+        "x": 40,
+        "y": 0,
+        "w": 2,
+        "h": 840
+      }
+    },
+    {
+      "level": "note",
+      "code": "contrast",
+      "msg": "1 text positions lie on a gradient or picture: judge their contrast by eye",
+      "at": null
+    }
+  ],
+  "stats": {
+    "texts": 12,
+    "words": 36,
+    "boxes": 0,
+    "links": 0,
+    "crossings": 0,
+    "minPx": 13,
+    "minContrast": 6.34,
+    "fonts": {
+      "\"Avenir Next Condensed\", \"Helvetica Neue\", sans-serif": "Avenir Next Condensed",
+      "Impact, \"DIN Condensed\", sans-serif": "Impact",
+      "\"Marker Felt\", Noteworthy, \"Chalkboard SE\", sans-serif": "Marker Felt"
+    },
+    "colours": 9,
+    "content": {
+      "x": 81,
+      "y": 0,
+      "w": 1519,
+      "h": 840
+    }
+  }
+}

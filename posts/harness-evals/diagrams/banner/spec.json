@@ -1,0 +1,28 @@
+{
+  "name": "banner",
+  "title": "Six Hours Unsupervised: Eval Loops for Long-Running Coding Agents",
+  "description": "Dark, bold blog banner. The headline 'Six hours unsupervised' sits next to a six-hour clock dial whose ring is made of green test ticks and one red regression, framed by an eval loop arrow and a terminal card showing the checks an agent runs alone.",
+  "goals": [
+    "Within five seconds: agents run for six hours without a human, and eval loops are what keep them honest",
+    "Headline 'SIX HOURS UNSUPERVISED' is the biggest element, readable as a phone thumbnail",
+    "Subline 'Eval loops for long-running coding agents' on a neon band",
+    "A six-hour clock/loop motif with test ticks, one red regression caught",
+    "Matches the blog's recent dark poster look: near-black ground, white condensed type, neon yellow-green accent, handwritten notes"
+  ],
+  "avoid": ["brand logos", "real people", "invented statistics"],
+  "canvas": { "width": 1600, "height": 840, "exact": true },
+  "display": 800,
+  "formats": ["jpg"],
+  "out": "/Users/tl/hack/Landisoft/blog/posts/harness-evals/banner.jpg",
+  "maxRounds": 5,
+  "style": {
+    "preset": "dark",
+    "source": "blog's latest banner posts/invest1200dollar/banner.png: near-black ground, white condensed headline, neon yellow-green #D7F23C accent, handwritten annotations",
+    "background": "#0B0D0A",
+    "colors": { "ink": "#F4F4EE", "muted": "#A3A89A", "line": "#5D6356", "surface": "#161A14", "surface2": "#20261C", "accent": "#D7F23C", "accent2": "#FF5A4E", "accent3": "#7DD3FC", "good": "#D7F23C", "bad": "#FF5A4E" },
+    "font": { "family": "Avenir Next Condensed, Helvetica Neue, sans-serif", "heading": "Impact, DIN Condensed, sans-serif", "mono": "Menlo, SF Mono, monospace", "size": 14 },
+    "shape": { "radius": 10, "stroke": 1, "shadow": "none" },
+    "minFontPx": 11,
+    "margin": 0.07
+  }
+}
